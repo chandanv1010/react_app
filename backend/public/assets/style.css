@@ -1,0 +1,621 @@
+/* RESET CSS */
+body{
+    margin:0;
+    font-family: Montserrat;
+    font-weight: 400;
+}
+a{
+    text-decoration:none;
+    color: blue;
+}
+ul{
+    margin:0;
+    padding:0;
+}
+li{
+    list-style: none;
+}
+
+.btn-primary{
+    background: #032660;
+}
+
+/* CUSTOMIZE */
+.inline-block{
+    display: inline-block;
+}
+.block{
+    display:block;
+}
+
+
+/* --- ĐỘ ĐẬM NHẠT CỦA CHỮ:  weight */
+.weight-100{
+    font-weight:100;
+}
+.weight-300{
+    font-weight: 300;
+}
+.weight-400 {
+    font-weight: 400;
+}
+.weight-600{
+    font-weight: 600;
+}
+.weight-700 {
+    font-weight: 700;
+}
+.weight-800{
+    font-weight: 800;
+}
+.weight-900{
+    font-weight: 900;
+}
+/* -- MARGIN -- */
+/* --- MARGIN TOP (Trên) --- */
+.mt0  { margin-top: 0; }
+.mt5  { margin-top: 5px; }
+.mt10 { margin-top: 10px; }
+.mt15 { margin-top: 15px; }
+.mt20 { margin-top: 20px; }
+.mt25 { margin-top: 25px; }
+.mt30 { margin-top: 30px; }
+.mt35 { margin-top: 35px; }
+.mt40 { margin-top: 40px; }
+.mt45 { margin-top: 45px; }
+.mt50 { margin-top: 50px; }
+
+/* --- MARGIN BOTTOM (Dưới) --- */
+.mb0  { margin-bottom: 0; }
+.mb5  { margin-bottom: 5px; }
+.mb10 { margin-bottom: 10px; }
+.mb15 { margin-bottom: 15px; }
+.mb20 { margin-bottom: 20px; }
+.mb25 { margin-bottom: 25px; }
+.mb30 { margin-bottom: 30px; }
+.mb35 { margin-bottom: 35px; }
+.mb40 { margin-bottom: 40px; }
+.mb45 { margin-bottom: 45px; }
+.mb50 { margin-bottom: 50px; }
+
+/* --- MARGIN LEFT (Trái) --- */
+.ml0  { margin-left: 0; }
+.ml5  { margin-left: 5px; }
+.ml10 { margin-left: 10px; }
+.ml15 { margin-left: 15px; }
+.ml20 { margin-left: 20px; }
+.ml25 { margin-left: 25px; }
+.ml30 { margin-left: 30px; }
+.ml35 { margin-left: 35px; }
+.ml40 { margin-left: 40px; }
+.ml45 { margin-left: 45px; }
+.ml50 { margin-left: 50px; }
+
+/* --- MARGIN RIGHT (Phải) --- */
+.mr0  { margin-right: 0; }
+.mr5  { margin-right: 5px; }
+.mr10 { margin-right: 10px; }
+.mr15 { margin-right: 15px; }
+.mr20 { margin-right: 20px; }
+.mr25 { margin-right: 25px; }
+.mr30 { margin-right: 30px; }
+.mr35 { margin-right: 35px; }
+.mr40 { margin-right: 40px; }
+.mr45 { margin-right: 45px; }
+.mr50 { margin-right: 50px; }
+
+/* --- PADDING TOP (Trên) --- */
+.p0  { padding: 0; }
+.p5  { padding: 5px; }
+.p10 { padding: 10px; }
+.p15 { padding: 15px; }
+.p20 { padding: 20px; }
+.p25 { padding: 25px; }
+.p30 { padding: 30px; }
+.p35 { padding: 35px; }
+.p40 { padding: 40px; }
+.p45 { padding: 45px; }
+.p50 { padding: 50px; }
+
+
+/* --- PADDING TOP (Trên) --- */
+.pt0  { padding-top: 0; }
+.pt5  { padding-top: 5px; }
+.pt10 { padding-top: 10px; }
+.pt15 { padding-top: 15px; }
+.pt20 { padding-top: 20px; }
+.pt25 { padding-top: 25px; }
+.pt30 { padding-top: 30px; }
+.pt35 { padding-top: 35px; }
+.pt40 { padding-top: 40px; }
+.pt45 { padding-top: 45px; }
+.pt50 { padding-top: 50px; }
+
+/* --- PADDING BOTTOM (Dưới) --- */
+.pb0  { padding-bottom: 0; }
+.pb5  { padding-bottom: 5px; }
+.pb10 { padding-bottom: 10px; }
+.pb15 { padding-bottom: 15px; }
+.pb20 { padding-bottom: 20px; }
+.pb25 { padding-bottom: 25px; }
+.pb30 { padding-bottom: 30px; }
+.pb35 { padding-bottom: 35px; }
+.pb40 { padding-bottom: 40px; }
+.pb45 { padding-bottom: 45px; }
+.pb50 { padding-bottom: 50px; }
+
+/* --- PADDING LEFT (Trái) --- */
+.pl0  { padding-left: 0; }
+.pl5  { padding-left: 5px; }
+.pl10 { padding-left: 10px; }
+.pl15 { padding-left: 15px; }
+.pl20 { padding-left: 20px; }
+.pl25 { padding-left: 25px; }
+.pl30 { padding-left: 30px; }
+.pl35 { padding-left: 35px; }
+.pl40 { padding-left: 40px; }
+.pl45 { padding-left: 45px; }
+.pl50 { padding-left: 50px; }
+
+/* --- PADDING RIGHT (Phải) --- */
+.pr0  { padding-right: 0; }
+.pr5  { padding-right: 5px; }
+.pr10 { padding-right: 10px; }
+.pr15 { padding-right: 15px; }
+.pr20 { padding-right: 20px; }
+.pr25 { padding-right: 25px; }
+.pr30 { padding-right: 30px; }
+.pr35 { padding-right: 35px; }
+.pr40 { padding-right: 40px; }
+.pr45 { padding-right: 45px; }
+.pr50 { padding-right: 50px; }
+
+/* --- CÁC MÀU CƠ BẢN --- */
+.text-000    { color: #000; }    /* Đen tuyền */
+.text-fff    { color: #fff; }    /* Trắng */
+.text-333    { color: #333; }    /* Xám đậm */
+.text-666    { color: #666; }    /* Xám trung bình */
+.text-999    { color: #999; }    /* Xám nhạt */
+
+/* --- ĐỎ (Red) --- */
+.text-red    { color: red; }
+.text-f00    { color: #f00; }
+.text-ff4d4f { color: #ff4d4f; } /* Đỏ sáng (Ant Design style) */
+
+/* --- XANH LÁ (Green) --- */
+.text-green  { color: green; }
+.text-0f0    { color: #0f0; }
+.text-52c41a { color: #52c41a; } /* Xanh lá cây sáng */
+
+/* --- XANH DƯƠNG (Blue) --- */
+.text-blue   { color: blue; }
+.text-00f    { color: #00f; }
+.text-1890ff { color: #1890ff; } /* Xanh dương chủ đạo */
+.text-007bff { color: #007bff; } /* Xanh dương Bootstrap */
+
+/* --- VÀNG (Yellow) --- */
+.text-yellow { color: yellow; }
+.text-ff0    { color: #ff0; }
+.text-faad14 { color: #faad14; } /* Vàng cam cảnh báo */
+
+/* --- CAM (Orange) --- */
+.text-orange { color: orange; }
+.text-ffa500 { color: #ffa500; }
+
+/* --- TÍM (Purple) --- */
+.text-purple { color: purple; }
+.text-722ed1 { color: #722ed1; }
+
+/* --- HỒNG (Pink) --- */
+.text-pink   { color: pink; }
+.text-eb2f96 { color: #eb2f96; }
+
+.size-1  { width: 1px; height: 1px; }
+.size-2  { width: 2px; height: 2px; }
+.size-3  { width: 3px; height: 3px; }
+.size-4  { width: 4px; height: 4px; }
+.size-5  { width: 5px; height: 5px; }
+.size-6  { width: 6px; height: 6px; }
+.size-7  { width: 7px; height: 7px; }
+.size-8  { width: 8px; height: 8px; }
+.size-9  { width: 9px; height: 9px; }
+.size-10 { width: 10px; height: 10px; }
+.size-11 { width: 11px; height: 11px; }
+.size-12 { width: 12px; height: 12px; }
+.size-13 { width: 13px; height: 13px; }
+.size-14 { width: 14px; height: 14px; }
+.size-15 { width: 15px; height: 15px; }
+.size-16 { width: 16px; height: 16px; }
+.size-17 { width: 17px; height: 17px; }
+.size-18 { width: 18px; height: 18px; }
+.size-19 { width: 19px; height: 19px; }
+.size-20 { width: 20px; height: 20px; }
+.size-21 { width: 21px; height: 21px; }
+.size-22 { width: 22px; height: 22px; }
+.size-23 { width: 23px; height: 23px; }
+.size-24 { width: 24px; height: 24px; }
+.size-25 { width: 25px; height: 25px; }
+.size-26 { width: 26px; height: 26px; }
+.size-27 { width: 27px; height: 27px; }
+.size-28 { width: 28px; height: 28px; }
+.size-29 { width: 29px; height: 29px; }
+.size-30 { width: 30px; height: 30px; }
+.size-31 { width: 31px; height: 31px; }
+.size-32 { width: 32px; height: 32px; }
+.size-33 { width: 33px; height: 33px; }
+.size-34 { width: 34px; height: 34px; }
+.size-35 { width: 35px; height: 35px; }
+.size-36 { width: 36px; height: 36px; }
+.size-37 { width: 37px; height: 37px; }
+.size-38 { width: 38px; height: 38px; }
+.size-39 { width: 39px; height: 39px; }
+.size-40 { width: 40px; height: 40px; }
+.size-41 { width: 41px; height: 41px; }
+.size-42 { width: 42px; height: 42px; }
+.size-43 { width: 43px; height: 43px; }
+.size-44 { width: 44px; height: 44px; }
+.size-45 { width: 45px; height: 45px; }
+.size-46 { width: 46px; height: 46px; }
+.size-47 { width: 47px; height: 47px; }
+.size-48 { width: 48px; height: 48px; }
+.size-49 { width: 49px; height: 49px; }
+.size-50 { width: 50px; height: 50px; }
+
+/* --- WIDTH (w-1 đến w-200) --- */
+.w-1   { width: 1px; }
+.w-2   { width: 2px; }
+.w-3   { width: 3px; }
+.w-4   { width: 4px; }
+.w-5   { width: 5px; }
+.w-6   { width: 6px; }
+.w-7   { width: 7px; }
+.w-8   { width: 8px; }
+.w-9   { width: 9px; }
+.w-10  { width: 10px; }
+.w-11  { width: 11px; }
+.w-12  { width: 12px; }
+.w-13  { width: 13px; }
+.w-14  { width: 14px; }
+.w-15  { width: 15px; }
+.w-16  { width: 16px; }
+.w-17  { width: 17px; }
+.w-18  { width: 18px; }
+.w-19  { width: 19px; }
+.w-20  { width: 20px; }
+.w-25  { width: 25px; }
+.w-30  { width: 30px; }
+.w-35  { width: 35px; }
+.w-40  { width: 40px; }
+.w-45  { width: 45px; }
+.w-50  { width: 50px; }
+.w-60  { width: 60px; }
+.w-70  { width: 70px; }
+.w-80  { width: 80px; }
+.w-90  { width: 90px; }
+.w-100 { width: 100px; }
+.w-110 { width: 110px; }
+.w-120 { width: 120px; }
+.w-130 { width: 130px; }
+.w-140 { width: 140px; }
+.w-150 { width: 150px; }
+.w-160 { width: 160px; }
+.w-170 { width: 170px; }
+.w-180 { width: 180px; }
+.w-190 { width: 190px; }
+.w-200 { width: 200px; }
+.w-full{width:100%;}
+
+/* --- HEIGHT (h-1 đến h-200) --- */
+.h-1   { height: 1px; }
+.h-2   { height: 2px; }
+.h-3   { height: 3px; }
+.h-4   { height: 4px; }
+.h-5   { height: 5px; }
+.h-6   { height: 6px; }
+.h-7   { height: 7px; }
+.h-8   { height: 8px; }
+.h-9   { height: 9px; }
+.h-10  { height: 10px; }
+.h-11  { height: 11px; }
+.h-12  { height: 12px; }
+.h-13  { height: 13px; }
+.h-14  { height: 14px; }
+.h-15  { height: 15px; }
+.h-16  { height: 16px; }
+.h-17  { height: 17px; }
+.h-18  { height: 18px; }
+.h-19  { height: 19px; }
+.h-20  { height: 20px; }
+.h-25  { height: 25px; }
+.h-30  { height: 30px; }
+.h-35  { height: 35px; }
+.h-40  { height: 40px; }
+.h-45  { height: 45px; }
+.h-50  { height: 50px; }
+.h-60  { height: 60px; }
+.h-70  { height: 70px; }
+.h-80  { height: 80px; }
+.h-90  { height: 90px; }
+.h-100 { height: 100px; }
+.h-110 { height: 110px; }
+.h-120 { height: 120px; }
+.h-130 { height: 130px; }
+.h-140 { height: 140px; }
+.h-150 { height: 150px; }
+.h-160 { height: 160px; }
+.h-170 { height: 170px; }
+.h-180 { height: 180px; }
+.h-190 { height: 190px; }
+.h-200 { height: 200px; }
+.h-full{height:100%;}
+
+/* ==================== MIN-WIDTH & MAX-WIDTH ==================== */
+
+/* --- MIN-WIDTH (min-w-) --- */
+.min-w-0   { min-width: 0; }
+.min-w-5   { min-width: 5px; }
+.min-w-10  { min-width: 10px; }
+.min-w-15  { min-width: 15px; }
+.min-w-20  { min-width: 20px; }
+.min-w-25  { min-width: 25px; }
+.min-w-30  { min-width: 30px; }
+.min-w-35  { min-width: 35px; }
+.min-w-40  { min-width: 40px; }
+.min-w-45  { min-width: 45px; }
+.min-w-50  { min-width: 50px; }
+.min-w-100 { min-width: 100px; }
+.min-w-150 { min-width: 150px; }
+.min-w-200 { min-width: 200px; }
+.min-w-full { min-width: 100%; }
+.min-w-screen { min-width: 100vw; }
+
+/* --- MAX-WIDTH (max-w-) --- */
+.max-w-0   { max-width: 0; }
+.max-w-5   { max-width: 5px; }
+.max-w-10  { max-width: 10px; }
+.max-w-15  { max-width: 15px; }
+.max-w-20  { max-width: 20px; }
+.max-w-25  { max-width: 25px; }
+.max-w-30  { max-width: 30px; }
+.max-w-35  { max-width: 35px; }
+.max-w-40  { max-width: 40px; }
+.max-w-45  { max-width: 45px; }
+.max-w-50  { max-width: 50px; }
+.max-w-100 { max-width: 100px; }
+.max-w-150 { max-width: 150px; }
+.max-w-200 { max-width: 200px; }
+.max-w-full { max-width: 100%; }
+
+
+/* ==================== MIN-HEIGHT & MAX-HEIGHT ==================== */
+
+/* --- MIN-HEIGHT (min-h-) --- */
+.min-h-0   { min-height: 0; }
+.min-h-5   { min-height: 5px; }
+.min-h-10  { min-height: 10px; }
+.min-h-15  { min-height: 15px; }
+.min-h-20  { min-height: 20px; }
+.min-h-25  { min-height: 25px; }
+.min-h-30  { min-height: 30px; }
+.min-h-35  { min-height: 35px; }
+.min-h-40  { min-height: 40px; }
+.min-h-45  { min-height: 45px; }
+.min-h-50  { min-height: 50px; }
+.min-h-100 { min-height: 100px; }
+.min-h-150 { min-height: 150px; }
+.min-h-200 { min-height: 200px; }
+.min-h-full { min-height: 100%; }
+.min-h-screen { min-height: 100vh; }
+
+/* --- MAX-HEIGHT (max-h-) --- */
+.max-h-0   { max-height: 0; }
+.max-h-5   { max-height: 5px; }
+.max-h-10  { max-height: 10px; }
+.max-h-15  { max-height: 15px; }
+.max-h-20  { max-height: 20px; }
+.max-h-25  { max-height: 25px; }
+.max-h-30  { max-height: 30px; }
+.max-h-35  { max-height: 35px; }
+.max-h-40  { max-height: 40px; }
+.max-h-45  { max-height: 45px; }
+.max-h-50  { max-height: 50px; }
+.max-h-100 { max-height: 100px; }
+.max-h-150 { max-height: 150px; }
+.max-h-200 { max-height: 200px; }
+.max-h-full { max-height: 100%; }
+
+/* Các mốc phổ biến từ 1 đến 100px */
+.rounded-0  { border-radius: 0; }
+.rounded-1  { border-radius: 1px; }
+.rounded-2  { border-radius: 2px; }
+.rounded-3  { border-radius: 3px; }
+.rounded-4  { border-radius: 4px; }
+.rounded-5  { border-radius: 5px; }
+.rounded-6  { border-radius: 6px; }
+.rounded-7  { border-radius: 7px; }
+.rounded-8  { border-radius: 8px; }
+.rounded-9  { border-radius: 9px; }
+.rounded-10 { border-radius: 10px; }
+.rounded-15 { border-radius: 15px; }
+.rounded-20 { border-radius: 20px; }
+.rounded-25 { border-radius: 25px; }
+.rounded-30 { border-radius: 30px; }
+.rounded-40 { border-radius: 40px; }
+.rounded-50 { border-radius: 50px; }
+.rounded-75 { border-radius: 75px; }
+.rounded-100 { border-radius: 100px; }
+.rounded-full { border-radius: 9999px; }
+
+.rounded-t-0  { border-top-left-radius: 0; border-top-right-radius: 0; }
+.rounded-t-5  { border-top-left-radius: 5px; border-top-right-radius: 5px; }
+.rounded-t-10 { border-top-left-radius: 10px; border-top-right-radius: 10px; }
+.rounded-t-15 { border-top-left-radius: 15px; border-top-right-radius: 15px; }
+.rounded-t-20 { border-top-left-radius: 20px; border-top-right-radius: 20px; }
+.rounded-t-50 { border-top-left-radius: 50px; border-top-right-radius: 50px; }
+
+/* Dưới (Bottom) */
+.rounded-b-0  { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.rounded-b-5  { border-bottom-left-radius: 5px; border-bottom-right-radius: 5px; }
+.rounded-b-10 { border-bottom-left-radius: 10px; border-bottom-right-radius: 10px; }
+.rounded-b-15 { border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
+.rounded-b-20 { border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+.rounded-b-50 { border-bottom-left-radius: 50px; border-bottom-right-radius: 50px; }
+
+/* Trái (Left) */
+.rounded-l-0  { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.rounded-l-5  { border-top-left-radius: 5px; border-bottom-left-radius: 5px; }
+.rounded-l-10 { border-top-left-radius: 10px; border-bottom-left-radius: 10px; }
+.rounded-l-20 { border-top-left-radius: 20px; border-bottom-left-radius: 20px; }
+
+/* Phải (Right) */
+.rounded-r-0  { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.rounded-r-5  { border-top-right-radius: 5px; border-bottom-right-radius: 5px; }
+.rounded-r-10 { border-top-right-radius: 10px; border-bottom-right-radius: 10px; }
+.rounded-r-20 { border-top-right-radius: 20px; border-bottom-right-radius: 20px; }
+
+
+/* --- BOX SHADOW --- */
+
+.shadow-none {
+    box-shadow: none;
+}
+
+.shadow-sm {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.shadow {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-md {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-lg {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-xl {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Đổ bóng thụt vào trong */
+.shadow-inner {
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+}
+
+.container{
+    width: 1280px;
+}
+
+.container-center{
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+.flex-space-between{
+    justify-content: space-between;
+}
+
+.flex-middle{
+    align-items: center;
+}
+
+
+
+.menu > li{
+    position: relative;
+}
+.menu-2{
+    position: absolute;
+    width: 250px;
+    left:0;
+    top: 100%;
+    display: none;
+}
+
+.menu > li:hover .menu-2{
+    display: block;
+}
+
+/* 1. Nếu như ưu tiên hiển thị đầy đủ nội dung hình ảnh -->  */
+.img-scaledown,
+.img-cover{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.img-cover > img {
+    display: block;
+    width:100%;
+    height:100%;
+    object-fit: cover;
+}
+.img-scaledown > img{
+    display: block;
+    width:100%;
+    height:100%;
+    object-fit: scale-down;
+}
+
+
+.panel-slide{
+    position: relative;
+}
+.panel-slide .panel-slide__overlay{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 670px;
+    left:calc(15% + 30px);
+}
+
+.slide-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.slide-grid .image{
+    height:70px;
+    width: 75px;
+}
+.slide__overlay--heading{
+    font-weight: 700;
+    font-size:45px;
+    line-height: 75px;
+    margin-bottom:25px;
+}
+.slide__overlay--heading > span{
+    color:#01489A;
+}
+
+.slide-button{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.slide-button .button-item > *{
+    display: block;
+    padding: 25px 15px;
+    text-transform: uppercase;
+    text-align:center;
+    font-weight: 600;
+}
+
+.button-primary{
+    background: #032660;
+}
+
+.slide-button .button-item:last-child{
+    border:1px solid #000;
+}
+
